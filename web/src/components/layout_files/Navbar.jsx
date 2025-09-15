@@ -43,7 +43,7 @@ const Navbar = () => {
           </a>
 
           <Link
-            className="text-gray-600 hover:text-[#137fec] hidden sm:block"
+            className="text-gray-600 hover:text-[#6C47FF] hidden sm:block"
             to="/login"
           >
             Log In
